@@ -15,8 +15,8 @@ const client = new Client({
 
 // ========== CONFIGURATION ==========
 const CONFIG = {
-  VERIFICATION_CHANNEL_ID: 'ID_DU_SALON_VERIFICATION', // ← à changer
-  VERIFIED_ROLE_ID: 'ID_DU_ROLE_VERIFIE',               // ← à changer
+  VERIFICATION_CHANNEL_ID: '1587148085312757851', // ← à changer
+  VERIFIED_ROLE_ID: '1587145666667479172',               // ← à changer
   ADMIN_ROLE_ID: 'ID_DU_ROLE_ADMIN',                    // optionnel, pour les commandes admin
   KEYS_FILE: path.join(__dirname, 'keys.json')
 };
